@@ -3,7 +3,7 @@
 # Salut, moi c'est Anderson 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=650&lines=Ing%C3%A9nieur+IA+en+formation;Python+%C2%B7+LangChain+%C2%B7+PyTorch;Je+construis+des+syst%C3%A8mes+d%27IA+utiles+en+Afrique" alt="Ingénieur IA en formation" />
-
+<br/>
 <img src="https://komarev.com/ghpvc/?username=yanders007&label=Vues%20du%20profil&color=F75C7E&style=flat" alt="Vues du profil" />
 
 </div>
