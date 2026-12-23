@@ -81,3 +81,12 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-141321?style=for-the-badge&logo=vercel&logoColor=white)](https://anderyabi.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anderson-yabi/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yabiander@gmail.com)
+
+---
+
+<div align="center">
+
+*Ouvert aux collaborations en IA/ML et applications Android — Cotonou, Bénin 🇧🇯*
+
+</div>
+
