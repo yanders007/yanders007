@@ -10,11 +10,11 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=DC2626&center=true&vCenter=true&width=650&lines=Ing%C3%A9nieur+IA+en+formation;Python+%C2%B7+LangChain+%C2%B7+PyTorch;Je+construis+des+syst%C3%A8mes+d%27IA+utiles+en+Afrique" alt="Ingénieur IA en formation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=700&lines=Ing%C3%A9nieur+IA+en+formation;Python+%C2%B7+LangChain+%C2%B7+PyTorch;La+voie+du+ninja+%3A+apprendre%2C+construire%2C+pers%C3%A9v%C3%A9rer" alt="Ingénieur IA en formation" />
 
 </div>
 
-## 👁️ Qui suis-je ?
+## 🍥 Qui suis-je ?
 
 <div align="center">
 
@@ -24,48 +24,48 @@ Je construis des **systèmes d'IA utiles en Afrique** : reconnaissance vocale po
 
 </div>
 
-## 🌀 Un peu plus sur moi
+## ⚔️ Ma voie du ninja
 
-- [x] Transformer les idées en produits qui marchent
-- [x] Apprendre en construisant des projets concrets
+- [x] Transformer les idées en produits qui marchent, mission après mission
+- [x] Apprendre en construisant des projets concrets, comme un entraînement quotidien
 - [x] **Actuellement :** IA/ML, LangChain, RAG, PyTorch
 - [x] **En apprentissage :** MLOps, déploiement de modèles, cybersécurité offensive
-- [x] Ouvert aux discussions code et idées, aux stages et aux collaborations
+- [x] Ouvert aux discussions code et idées, aux stages et aux collaborations — formons une équipe
 
-## 📊 GitHub Status
+## 🔥 Chakra GitHub
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=yanders007&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117&title_color=F2B233&icon_color=DC2626&text_color=C9D1D9" alt="Statistiques GitHub" />
+<img src="https://github-readme-stats.vercel.app/api?username=yanders007&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117&title_color=F97316&icon_color=DC2626&text_color=C9D1D9" alt="Statistiques GitHub" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yanders007&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=F2B233&icon_color=DC2626&text_color=C9D1D9" alt="Langages les plus utilisés" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yanders007&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=F97316&icon_color=DC2626&text_color=C9D1D9" alt="Langages les plus utilisés" />
 
-<img src="https://streak-stats.demolab.com?user=yanders007&hide_border=true&background=0D1117&ring=DC2626&fire=DC2626&currStreakLabel=F2B233&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=C9D1D9" alt="Série de contributions" />
+<img src="https://streak-stats.demolab.com?user=yanders007&hide_border=true&background=0D1117&ring=DC2626&fire=F97316&currStreakLabel=F97316&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=C9D1D9" alt="Série de contributions" />
 
 </div>
 
-## 🛠️ Mes stacks
+## 🌀 Mes techniques
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,kotlin,androidstudio,react,ts,js,fastapi,supabase,postgres,docker,kubernetes,linux,git,github,vscode&perline=9" alt="Mes stacks" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,kotlin,androidstudio,react,ts,js,fastapi,supabase,postgres,docker,kubernetes,linux,git,github,vscode&perline=9" alt="Mes techniques" />
 
 **LangChain · RAG · Hugging Face · OpenRouter · Oracle PL/SQL · TryHackMe · HackTheBox**
 
 </div>
 
-## 🌟 Mes meilleurs projets
+## 📜 Mes missions accomplies
 
 <div align="center">
 
-<a href="https://github.com/yanders007/Qoriva"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yanders007&repo=Qoriva&hide_border=true&bg_color=0D1117&title_color=F2B233&icon_color=DC2626&text_color=C9D1D9" alt="Qoriva" /></a>
-<a href="https://github.com/yanders007/actually"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yanders007&repo=actually&hide_border=true&bg_color=0D1117&title_color=F2B233&icon_color=DC2626&text_color=C9D1D9" alt="actually" /></a>
+<a href="https://github.com/yanders007/Qoriva"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yanders007&repo=Qoriva&hide_border=true&bg_color=0D1117&title_color=F97316&icon_color=DC2626&text_color=C9D1D9" alt="Qoriva" /></a>
+<a href="https://github.com/yanders007/actually"><img src="https://github-readme-stats.vercel.app/api/pin/?username=yanders007&repo=actually&hide_border=true&bg_color=0D1117&title_color=F97316&icon_color=DC2626&text_color=C9D1D9" alt="actually" /></a>
 
 🎙️ Je travaille aussi sur la **reconnaissance vocale en fongbe** (Zindi) et sur **Mystvale 3D**.
 
 </div>
 
-## 📫 Me joindre
+## 🐸 Invoque-moi
 
 <div align="center">
 
@@ -79,6 +79,6 @@ Je construis des **systèmes d'IA utiles en Afrique** : reconnaissance vocale po
 
 <div align="center">
 
-*Apprendre en observant, construire en silence.*
+*Apprendre en observant, construire en silence. Dattebayo.*
 
 </div>
