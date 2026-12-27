@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:7F1D1D,100:F59E0B&height=120&section=header&text=ANDERSON%20YABI&fontSize=42&fontColor=FDE68A&fontAlignY=38&desc=Notice.%20Unique%20Skill%20acquired%3A%20AI%20Engineering&descSize=16&descAlignY=62&descColor=FCA5A5" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=F59E0B&center=true&vCenter=true&width=720&lines=Notice.+Skill+acquisition+in+progress...;Unique+Skill%3A+Great+Sage+%E2%80%94+AI+%2F+ML;Unique+Skill%3A+Predator+%E2%80%94+absorb%2C+learn%2C+evolve;Sharingan+open.+Building+in+silence.)](https://github.com/yanders007)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=F59E0B&center=true&vCenter=true&width=720&lines=Notice.+Skill+acquisition+in+progress...;Unique+Skill%3A+Inference+%E2%80%94+AI+%2F+ML;Unique+Skill%3A+Adaptability+%E2%80%94+absorb%2C+learn%2C+evolve;Sharingan+open.+Building+in+silence.)](https://github.com/yanders007)
 
 ![Profile views](https://komarev.com/ghpvc/?username=yanders007&style=for-the-badge&color=F59E0B&label=MANA+RESERVE)
 [![Followers](https://img.shields.io/github/followers/yanders007?style=for-the-badge&color=7F1D1D&labelColor=0D0D0D&logo=github)](https://github.com/yanders007?tab=followers)
@@ -24,20 +24,22 @@ Je construis des **systèmes d'IA utiles en Afrique** : reconnaissance vocale po
 <img src="assets/rimuru-sage.jpg" width="560" alt="Great Sage"/>
 </div>
 
-## ◆ Unique Skill — 大賢者 Great Sage
+## ◆ Unique Skill — 推論者 Inference
 
 - [x] **Analyse** — IA/ML, PyTorch, LangChain, RAG, agents
 - [x] **Prédiction** — modèles entraînés et évalués, mission après mission
 - [x] **Actuellement :** MLOps, déploiement de modèles, MLflow
 - [x] **En apprentissage :** cybersécurité offensive, systèmes distribués
 
+<div align="center"><img src="assets/panel-inference.jpg" width="560" alt="Inference"/></div>
+
 <div align="center">
-<img src="assets/rimuru-predator.jpg" width="560" alt="Predator"/>
+<img src="assets/panel-adaptability.jpg" width="560" alt="Adaptability"/>
 </div>
 
-## ◆ Unique Skill — 捕食者 Predator
+## ◆ Unique Skill — 適応者 Adaptability
 
-- [x] Absorber chaque technologie rencontrée, puis la maîtriser
+- [x] Absorber chaque technologie rencontrée, s'y adapter, puis la maîtriser
 - [x] Transformer les idées en produits qui marchent
 - [x] Ouvert aux discussions code et idées, aux stages et aux collaborations — formons une équipe
 
@@ -72,8 +74,10 @@ Je construis des **systèmes d'IA utiles en Afrique** : reconnaissance vocale po
 
 🎙️ Je travaille aussi sur la **reconnaissance vocale en fongbe** (Zindi) et sur **Mystvale 3D**.
 
+## ◆ Unique Skill — 進化者 Evolution
+
 <div align="center">
-<img src="assets/rimuru-evolution.jpg" width="640" alt="Evolution"/>
+<img src="assets/panel-evolution.jpg" width="640" alt="Evolution"/>
 </div>
 
 ## ◆ Summon — Invoque-moi
