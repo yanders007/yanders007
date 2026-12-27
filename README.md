@@ -45,8 +45,8 @@ Je construis des **systèmes d'IA utiles en Afrique** : reconnaissance vocale po
 
 <div align="center">
 
-![Statistiques GitHub](https://github-readme-stats-sigma-five.vercel.app/api?username=yanders007&show_icons=true&hide_border=true&count_private=true&bg_color=0D0D0D&title_color=F59E0B&icon_color=DC2626&text_color=FDE68A)
-![Langages les plus utilisés](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=yanders007&layout=compact&langs_count=6&hide_border=true&bg_color=0D0D0D&title_color=F59E0B&icon_color=DC2626&text_color=FDE68A)
+![Statistiques GitHub](https://github-readme-stats-eight-theta.vercel.app/api?username=yanders007&show_icons=true&hide_border=true&count_private=true&bg_color=0D0D0D&title_color=F59E0B&icon_color=DC2626&text_color=FDE68A)
+![Langages les plus utilisés](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=yanders007&layout=compact&langs_count=6&hide_border=true&bg_color=0D0D0D&title_color=F59E0B&icon_color=DC2626&text_color=FDE68A)
 ![Série de contributions](https://streak-stats.demolab.com?user=yanders007&hide_border=true&background=0D0D0D&ring=F59E0B&fire=DC2626&currStreakLabel=F59E0B&sideLabels=FDE68A&currStreakNum=FDE68A&sideNums=FDE68A&dates=FDE68A)
 
 </div>
@@ -65,8 +65,8 @@ Je construis des **systèmes d'IA utiles en Afrique** : reconnaissance vocale po
 
 <div align="center">
 
-[![Qoriva](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=yanders007&repo=Qoriva&hide_border=true&bg_color=0D0D0D&title_color=F59E0B&icon_color=DC2626&text_color=FDE68A)](https://github.com/yanders007/Qoriva)
-[![actually](https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=yanders007&repo=actually&hide_border=true&bg_color=0D0D0D&title_color=F59E0B&icon_color=DC2626&text_color=FDE68A)](https://github.com/yanders007/actually)
+[![Qoriva](https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=yanders007&repo=Qoriva&hide_border=true&bg_color=0D0D0D&title_color=F59E0B&icon_color=DC2626&text_color=FDE68A)](https://github.com/yanders007/Qoriva)
+[![actually](https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=yanders007&repo=actually&hide_border=true&bg_color=0D0D0D&title_color=F59E0B&icon_color=DC2626&text_color=FDE68A)](https://github.com/yanders007/actually)
 
 </div>
 
