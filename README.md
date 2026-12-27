@@ -10,7 +10,7 @@
 [![Followers](https://img.shields.io/github/followers/yanders007?style=for-the-badge&color=7F1D1D&labelColor=0D0D0D&logo=github)](https://github.com/yanders007?tab=followers)
 [![Stars](https://img.shields.io/github/stars/yanders007?style=for-the-badge&color=F59E0B&labelColor=0D0D0D&logo=github)](https://github.com/yanders007?tab=repositories)
 
-<img src="assets/slime-circle.jpg" width="420" alt="Golden magic circle"/>
+<img src="assets/skill-circle.jpg" width="760" alt="Golden magic circle"/>
 
 </div>
 
@@ -21,7 +21,7 @@ Moi c'est **Anderson**, étudiant en **L3 Informatique à l'UAC**, à **Cotonou,
 Je construis des **systèmes d'IA utiles en Afrique** : reconnaissance vocale pour le **fongbe**, applications **Android** propulsées par l'IA, agents et RAG avec **LangChain**. J'ai terminé le **CS50 AI de Harvard**, et ma méthode est simple : **absorber, analyser, évoluer** — apprendre en construisant.
 
 <div align="center">
-<img src="assets/slime-sage.jpg" width="560" alt="Great Sage"/>
+<img src="assets/skill-sage.jpg" width="560" alt="Great Sage"/>
 </div>
 
 ## ◆ Unique Skill — 大賢者 Great Sage
@@ -32,7 +32,7 @@ Je construis des **systèmes d'IA utiles en Afrique** : reconnaissance vocale po
 - [x] **En apprentissage :** cybersécurité offensive, systèmes distribués
 
 <div align="center">
-<img src="assets/slime-predator.jpg" width="560" alt="Predator"/>
+<img src="assets/skill-predator.jpg" width="560" alt="Predator"/>
 </div>
 
 ## ◆ Unique Skill — 捕食者 Predator
@@ -73,7 +73,7 @@ Je construis des **systèmes d'IA utiles en Afrique** : reconnaissance vocale po
 🎙️ Je travaille aussi sur la **reconnaissance vocale en fongbe** (Zindi) et sur **Mystvale 3D**.
 
 <div align="center">
-<img src="assets/slime-evolution.jpg" width="640" alt="Evolution"/>
+<img src="assets/skill-evolution.jpg" width="640" alt="Evolution"/>
 </div>
 
 ## ◆ Summon — Invoque-moi
