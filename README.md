@@ -10,7 +10,7 @@
 [![Followers](https://img.shields.io/github/followers/yanders007?style=for-the-badge&color=7F1D1D&labelColor=0D0D0D&logo=github)](https://github.com/yanders007?tab=followers)
 [![Stars](https://img.shields.io/github/stars/yanders007?style=for-the-badge&color=F59E0B&labelColor=0D0D0D&logo=github)](https://github.com/yanders007?tab=repositories)
 
-<img src="assets/rimuru-notice.jpg" width="760" alt="Golden magic circle"/>
+<img src="assets/skill-circle-real.jpg" width="560" alt="Golden magic circle"/>
 
 </div>
 
@@ -77,7 +77,7 @@ Je construis des **systèmes d'IA utiles en Afrique** : reconnaissance vocale po
 ## ◆ Unique Skill — 進化者 Evolution
 
 <div align="center">
-<img src="assets/panel-evolution.jpg" width="640" alt="Evolution"/>
+<img src="assets/skill-evolution-real.jpg" width="640" alt="Evolution"/>
 </div>
 
 ## ◆ Summon — Invoque-moi
